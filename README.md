@@ -105,7 +105,7 @@ gcc -finput-charset=UTF-8 -fexec-charset=GBK main.c -o main.exe
 
 这三者需要匹配，否则中文就可能出现乱码。
 
-VS Code 上传到 GitHub 网络握手不成功大多是因为VPN不稳定。
+⭐⭐⭐VS Code 上传到 GitHub 网络握手不成功大多是因为VPN不稳定。⭐⭐⭐
 
 ## 学习过程记录
 
