@@ -1,0 +1,29 @@
+# 编译生成文件
+
+*.exe
+*.o
+*.obj
+
+# Code::Blocks 编译目录
+
+bin/
+obj/
+
+# Code::Blocks 临时配置文件
+
+*.depend
+*.layout
+
+# VS Code 本地配置
+
+.vscode/
+
+# 运行时数据文件
+
+# 如果 books.dat / users.dat 只是测试数据，可以不忽略；
+
+# 如果里面有账号、密码或个人数据，建议忽略。
+
+# books.dat
+
+# users.dat
