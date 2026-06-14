@@ -105,6 +105,8 @@ gcc -finput-charset=UTF-8 -fexec-charset=GBK main.c -o main.exe
 
 这三者需要匹配，否则中文就可能出现乱码。
 
+VS Code 上传到 GitHub 网络握手不成功大多是因为VPN不稳定。
+
 ## 学习过程记录
 
 这次整理项目的重点不只是上传代码，而是学习如何把以前写过的课程设计项目重新整理成一个可以放到 GitHub 上的项目。
